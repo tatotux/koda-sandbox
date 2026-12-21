@@ -1,1 +1,3 @@
-export function count(items:string[]) { return items.length }
+export function count(items: string[]): number {
+  return new Set(items).size
+}
